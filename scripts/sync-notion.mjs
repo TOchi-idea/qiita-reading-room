@@ -3,18 +3,22 @@ import {resolve,join} from 'node:path';
 import {pathToFileURL} from 'node:url';
 const categories=['最新記事','人気・注目記事','異分野からの応用候補','エンジニア向けコラム'];
 const fields={'タイトル':'title','Qiita記事ID':'rich_text','URL':'url','分類':'select','タグ':'multi_select','収集日':'date','公開日':'date','更新日':'date','指標確認日':'date','要約':'rich_text','用途・実践ポイント':'rich_text','前提・注意点':'rich_text','いいね数':'number','ストック数':'number'};
-const text=p=>(p?.[p.type]||[]).map(x=>x.plain_text??x.text?.content??'').join('');
+const text=p=>(p?.title??p?.rich_text??[]).map(x=>x.plain_text??x.text?.content??'').join('');
 const date=p=>p?.date?.start?.slice(0,10)??null;
 export function convert(page){
   const p=page.properties;
   if(!p)throw Error('Notion returned an entry without properties');
-  return {id:text(p['Qiita記事ID']),title:text(p['タイトル']),url:p.URL?.url??null,category:p['分類']?.select?.name??null,tags:(p['タグ']?.multi_select??[]).map(t=>t.name),collected:date(p['収集日']),published:date(p['公開日']),updated:date(p['更新日']),summary:text(p['要約']),use:text(p['用途・実践ポイント']),caveat:text(p['前提・注意点']),likes:p['いいね数']?.number??null,stocks:p['ストック数']?.number??null,metricsDate:date(p['指標確認日'])};
+  return {id:text(p['Qiita記事ID']).trim(),title:text(p['タイトル']),url:p.URL?.url??null,category:p['分類']?.select?.name??null,tags:(p['タグ']?.multi_select??[]).map(t=>t.name),collected:date(p['収集日']),published:date(p['公開日']),updated:date(p['更新日']),summary:text(p['要約']),use:text(p['用途・実践ポイント']),caveat:text(p['前提・注意点']),likes:p['いいね数']?.number??null,stocks:p['ストック数']?.number??null,metricsDate:date(p['指標確認日'])};
 }
 export function validate(articles,previous){
   if(!articles.length)throw Error('Empty collection: keeping the published site');
   const ids=new Set();
-  for(const a of articles){
-    if(!/^[a-f0-9]{20}$/.test(a.id)||ids.has(a.id)||!a.title||!categories.includes(a.category))throw Error('Invalid article or duplicate ID');
+  for(const [index,a] of articles.entries()){
+    const label='Article #'+(index+1)+(/^[a-f0-9]{20}$/.test(a.id)?' (Qiita '+a.id+')':'');
+    if(!/^[a-f0-9]{20}$/.test(a.id))throw Error(label+': Qiita記事ID is missing or invalid (length '+(a.id?.length??0)+')');
+    if(ids.has(a.id))throw Error(label+': duplicate Qiita記事ID');
+    if(!a.title)throw Error(label+': タイトル is missing');
+    if(!categories.includes(a.category))throw Error(label+': 分類 is missing or invalid');
     ids.add(a.id);
     const u=new URL(a.url);
     if(u.protocol!=='https:'||u.hostname!=='qiita.com'||u.username||u.password||!/^\/[^/]+\/items\/[a-f0-9]{20}$/.test(u.pathname)||u.pathname.split('/').at(-1)!==a.id||u.search||u.hash)throw Error('Invalid Qiita URL');
@@ -73,3 +77,4 @@ export async function main(){
   console.log(`Validated ${articles.length} articles; changed=${changed}. Only public article fields are exported.`);
 }
 if(process.argv[1]&&import.meta.url===pathToFileURL(resolve(process.argv[1])).href)main().catch(e=>{console.error(e.message);process.exitCode=1;});
+
