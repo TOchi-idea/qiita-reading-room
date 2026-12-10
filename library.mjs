@@ -1,0 +1,6 @@
+export const CATEGORIES=["最新記事","人気・注目記事","異分野からの応用候補","エンジニア向けコラム"];
+export const categoryNames={"最新記事":"最新","人気・注目記事":"人気・注目","異分野からの応用候補":"異分野の応用","エンジニア向けコラム":"コラム"};
+export function searchKey(a){return [a.title,a.summary,a.use,a.caveat,...a.tags].join(" ").normalize("NFKC").toLocaleLowerCase("ja");}
+export function filterArticles(articles,state){const terms=state.query.normalize("NFKC").toLocaleLowerCase("ja").trim().split(/\s+/).filter(Boolean);return articles.filter(a=>(!state.category||a.category===state.category)&&(!state.date||a.collected===state.date)&&(!state.savedOnly||state.saved.has(a.id))&&terms.every(t=>searchKey(a).includes(t))&&(!state.tags.size||(state.matchAll?[...state.tags].every(t=>a.tags.includes(t)):[...state.tags].some(t=>a.tags.includes(t)))));}
+export function sortArticles(articles,by){return [...articles].sort((a,b)=>{if(by==="title")return a.title.localeCompare(b.title,"ja");if(by==="likes")return (b.likes??-1)-(a.likes??-1)||(b.collected||"").localeCompare(a.collected||"")||a.id.localeCompare(b.id);return (b[by==="published"?"published":"collected"]||"").localeCompare(a[by==="published"?"published":"collected"]||"")||a.title.localeCompare(b.title,"ja");});}
+

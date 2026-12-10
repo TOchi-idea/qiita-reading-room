@@ -1,0 +1,23 @@
+.intro,.card-summary,.use-preview{font-size:1rem}
+.category-tabs button,.tag-btn,.tag-mode button,.field-label,.sort-label select,.sidebar-bottom select,.saved-filter{font-size:.875rem}
+.card-title{font-size:1.0625rem}
+.article-tag{font-size:.75rem}
+/* 記事と操作に集中する簡潔な表示 */
+:root{--bg:#fff}
+.topbar{height:72px}
+.site-title{font-size:1.25rem;line-height:1.5;letter-spacing:0;margin:0;font-weight:650}
+.collection-info{display:flex;align-items:center;gap:20px;flex-wrap:wrap;margin:20px 0;font-size:.875rem;color:var(--muted)}
+.collection-info strong{font-weight:600;color:var(--ink)}
+.collection-info #exportDate{margin-left:auto}
+.library-grid{gap:28px}
+.search-box{box-shadow:none;border-radius:8px}
+.search-box input{min-height:48px}
+.article-card{border-radius:8px;box-shadow:none}
+.article-card:hover{box-shadow:none}
+.cards{gap:16px}
+.use-preview{border-radius:5px}
+footer{margin-top:36px;padding-top:18px;padding-bottom:20px}
+footer p{font-size:.75rem}
+@media(max-width:820px){.topbar{height:64px}.collection-info{gap:14px;margin:16px 0}.site-title{font-size:1.0625rem}.library-grid{display:block}footer p{width:auto;order:0}}
+@media(max-width:520px){.collection-info #exportDate{margin-left:0}.collection-info{column-gap:16px;row-gap:6px}.article-card{padding:18px}.notion-link{max-width:none}}
+
