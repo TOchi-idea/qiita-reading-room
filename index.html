@@ -1,7 +1,35 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#113d40"><title>河川と技術のリーディングルーム</title><meta name="description" content="河川・土木から異分野の応用まで。収集したQiita記事をタグとキーワードで探すライブラリ。"><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./readability.css"></head>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#113d40"><title>河川と技術のリーディングルーム</title><meta name="description" content="河川・土木から異分野の応用まで。収集したQiita記事をタグとキーワードで探すライブラリ。"><link rel="stylesheet" href="./style.css"><link rel="stylesheet" href="./readability.css"><style id="compact-list">
+/* Compact article list: keep full summaries and usage in the detail dialog. */
+.topbar{height:60px;gap:16px}
+.topbar,main,footer{max-width:1680px;padding-left:24px;padding-right:24px}
+.notion-link{font-size:.875rem;white-space:nowrap;padding:8px 12px;max-width:none}
+.collection-info{margin:12px 0;gap:18px}
+.search-row{margin-bottom:16px}
+.search-box input{min-height:44px}
+.library-grid{grid-template-columns:216px minmax(0,1fr);gap:24px}
+.category-tabs{gap:20px}
+.category-tabs button{padding-bottom:10px}
+.results-toolbar{margin:12px 0}
+.results-toolbar strong{font-size:1.125rem}
+.cards{display:flex;flex-direction:column;gap:0;border-top:1px solid var(--line)}
+.article-card{display:grid;grid-template-columns:138px minmax(0,1fr) 142px;grid-template-rows:auto auto auto;gap:4px 16px;padding:12px 0;border:0;border-bottom:1px solid var(--line);border-radius:0;box-shadow:none;align-items:start}
+.article-card:hover{background:#f8fbfa;box-shadow:none}
+.card-top{grid-column:1;grid-row:1/4;flex-direction:column;align-items:flex-start;gap:4px;margin:0}
+.category-label{font-size:.75rem;letter-spacing:0;padding:4px 6px}
+.save-button{width:32px;height:32px;min-height:32px}
+.card-title{grid-column:2;grid-row:1;margin:0;font-size:1rem;line-height:1.5;letter-spacing:0;-webkit-line-clamp:2}
+.card-summary{grid-column:2;grid-row:2;margin:0;font-size:1rem;line-height:1.5;-webkit-line-clamp:1}
+.use-preview{display:none}
+.card-tags{grid-column:2;grid-row:3;gap:4px;margin:0;padding:0}
+.card-tags .article-tag{font-size:.75rem;line-height:1.4;min-height:24px;padding:3px 6px}
+.card-bottom{grid-column:3;grid-row:1/4;flex-direction:column;align-items:flex-end;justify-content:flex-start;gap:8px;border:0;margin:0;padding:4px 0;font-size:.75rem;line-height:1.5;white-space:nowrap}
+@media(max-width:1100px){.library-grid{grid-template-columns:196px minmax(0,1fr);gap:20px}.article-card{grid-template-columns:116px minmax(0,1fr);gap:4px 12px}.card-top{grid-row:1/3}.category-label{font-size:.75rem}.card-bottom{grid-column:2;grid-row:4;flex-direction:row;align-items:center;justify-content:flex-start;padding:0;gap:16px}}
+@media(max-width:820px){.topbar,main,footer{padding-left:16px;padding-right:16px}.topbar{height:56px}.library-grid{display:block}.search-row{margin-bottom:12px}.category-tabs{gap:18px}.article-card{grid-template-columns:116px minmax(0,1fr);padding:12px 0}.notion-link{font-size:.875rem}.card-title{font-size:1rem}.card-summary{font-size:1rem}.card-bottom{font-size:.75rem}}
+@media(max-width:520px){.site-title{font-size:1rem}.notion-link{font-size:.875rem;padding:7px 9px}.collection-info{row-gap:4px;margin:10px 0}.article-card{grid-template-columns:minmax(0,1fr);gap:5px}.card-top{grid-column:1;grid-row:1;flex-direction:row;align-items:center;justify-content:space-between}.card-title{grid-column:1;grid-row:2}.card-summary{grid-column:1;grid-row:3}.card-tags{grid-column:1;grid-row:4}.card-bottom{grid-column:1;grid-row:5;flex-wrap:wrap;white-space:normal}}
+</style></head>
 <body>
-<header class="topbar"><h1 class="site-title">Qiita収集記事</h1></header>
+<header class="topbar"><h1 class="site-title">Qiita収集記事</h1><a class="notion-link" href="https://app.notion.com/p/42f310aad61a8110b8fdf75e0d9506ab" target="_blank" rel="noopener noreferrer">Notionデータベース</a></header>
 <main>
 <div class="collection-info" aria-label="収録情報"><span><strong id="total">—</strong> 記事</span><span><strong id="tagTotal">—</strong> タグ</span><span id="exportDate">読み込み中</span></div>
 <section class="library" aria-label="記事を探す">
