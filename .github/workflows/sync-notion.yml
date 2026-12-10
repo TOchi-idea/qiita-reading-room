@@ -1,9 +1,11 @@
 name: Sync Notion and publish
 
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '17,47 * * * *'
+
   push:
     branches: [main]
     paths:
@@ -15,14 +17,17 @@ on:
       - 'scripts/sync-notion.mjs'
       - '.github/workflows/sync-notion.yml'
 
+
 concurrency:
   group: notion-pages
   cancel-in-progress: false
+
 
 permissions:
   contents: write
   pages: write
   id-token: write
+
 
 jobs:
   sync-and-publish:
@@ -33,9 +38,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v6
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: '22'
+          package-manager-cache: false
       - name: Read and validate Notion collection
         id: sync
         env:
@@ -64,3 +70,4 @@ jobs:
         if: steps.sync.outputs.changed == 'true' || github.event_name != 'schedule'
         id: deployment
         uses: actions/deploy-pages@v4
+
