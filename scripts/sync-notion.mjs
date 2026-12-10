@@ -30,8 +30,9 @@ export function validate(articles,previous){
 }
 export async function readAll(api,source){
   const rows=[],cursors=new Set();let cursor;
+  const query=new URLSearchParams(Object.keys(fields).map(name=>['filter_properties',name]));
   do{
-    const r=await api(`/data_sources/${source}/query`,{page_size:100,sorts:[{property:'Qiita記事ID',direction:'ascending'}],...(cursor?{start_cursor:cursor}:{})});
+    const r=await api(`/data_sources/${source}/query?${query}`,{page_size:100,sorts:[{property:'Qiita記事ID',direction:'ascending'}],...(cursor?{start_cursor:cursor}:{})});
     if(!Array.isArray(r.results)||typeof r.has_more!=='boolean')throw Error('Invalid paginated response');
     rows.push(...r.results);
     if(!r.has_more)break;
@@ -61,12 +62,7 @@ export async function main(){
   for(const [name,type]of Object.entries(fields))if(schema.properties?.[name]?.type!==type)throw Error(`Unexpected Notion property: ${name}`);
   const old=JSON.parse(await readFile(join(root,'articles.json'),'utf8'));
   if(!Array.isArray(old.articles)||!old.articles.length)throw Error('Missing existing article baseline');
-  const converted=(await readAll(api,source)).map(convert);
-  const isEmpty=a=>Object.values(a).every(v=>v===null||v===''||(Array.isArray(v)&&v.length===0));
-  const emptyCount=converted.filter(isEmpty).length;
-  console.log('Notion rows: '+converted.length+'; completely empty draft rows ignored: '+emptyCount);
-  const articles=converted.filter(a=>!isEmpty(a)).sort((a,b)=>a.id.localeCompare(b.id));
-  if(articles.some(a=>!a.id))console.log(JSON.stringify({missingIdRows:articles.filter(a=>!a.id).map(a=>({titlePresent:!!a.title,urlPresent:!!a.url,classified:!!a.category,tags:a.tags.length}))}));
+  const articles=(await readAll(api,source)).map(convert).sort((a,b)=>a.id.localeCompare(b.id));
   validate(articles,old);
   const before=[...old.articles].sort((a,b)=>a.id.localeCompare(b.id));
   const changed=JSON.stringify(articles)!==JSON.stringify(before);
