@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-10",
+  "exportedAt": "2026-12-11",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -1142,6 +1142,26 @@
       "likes": 20,
       "stocks": 17,
       "metricsDate": "2026-12-01"
+    },
+    {
+      "id": "42c26e66c7b3b825f1e5",
+      "title": "自作言語PGのわずか23行・972バイトで、20万件のデータを処理するAI設備監視システムを構築してみた",
+      "url": "https://qiita.com/masamunekunmaxpower/items/42c26e66c7b3b825f1e5",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "異常検知",
+        "IoT・センサー",
+        "機械学習"
+      ],
+      "collected": "2026-12-11",
+      "published": "2026-12-06",
+      "updated": null,
+      "summary": "温度・振動で異常を分類し、電力の集計と警報状態の保存を組み合わせた設備監視の試作。",
+      "use": "排水機場のポンプを対象に、起動時と定常運転時を分けて温度・振動の平常範囲を作り、逸脱を巡視の候補にする。",
+      "caveat": "実機への適用精度は確認されていない。運転条件別に誤報を検証する。",
+      "likes": 0,
+      "stocks": null,
+      "metricsDate": "2026-12-11"
     },
     {
       "id": "439bda5ea9234b7d9013",
@@ -3206,6 +3226,26 @@
       "metricsDate": "2026-11-17"
     },
     {
+      "id": "d99e436fe0b19e151709",
+      "title": "〖国のデータをしゃぶり尽くせ！〗無料で使える公共データ100選〖永久保存版〗",
+      "url": "https://qiita.com/Retro-Maid/items/d99e436fe0b19e151709",
+      "category": "人気・注目記事",
+      "tags": [
+        "GIS",
+        "データ基盤",
+        "防災"
+      ],
+      "collected": "2026-12-11",
+      "published": "2026-07-11",
+      "updated": "2026-07-14",
+      "summary": "国土数値情報、避難所、水文水質、地盤、3D都市モデルなどの公開データを用途別に整理。",
+      "use": "流域治水の基礎資料を集める際、避難所・水文・土地利用データの入手先を一覧化する。",
+      "caveat": "利用条件・更新年度・空間精度は配布元で確認する。",
+      "likes": 102,
+      "stocks": null,
+      "metricsDate": "2026-12-11"
+    },
+    {
       "id": "da7639f883bb1439eb83",
       "title": "夜から朝までのタイムラプスで自動露出を検証する",
       "url": "https://qiita.com/nokorishiro/items/da7639f883bb1439eb83",
@@ -3327,6 +3367,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "e265fa3b3ef4f0a8b736",
+      "title": "AIに合格させるな｜生成と検証を分ける、AI開発の「検収」の設計〖第1回 統制設計編〗",
+      "url": "https://qiita.com/realbios/items/e265fa3b3ef4f0a8b736",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "テスト・品質保証",
+        "設計・要件定義"
+      ],
+      "collected": "2026-12-11",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "summary": "生成と検証を役割として分け、受入基準を作成担当から独立させる設計を提案。",
+      "use": "解析成果のレビュー前に、入力条件・再現手順・許容誤差を別担当と合意し、判定根拠を残す。",
+      "caveat": "記事は設計と概念実証段階。",
+      "likes": 0,
+      "stocks": null,
+      "metricsDate": "2026-12-11"
     },
     {
       "id": "e2c0a869f5037b616744",
