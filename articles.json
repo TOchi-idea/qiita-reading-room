@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-11",
+  "exportedAt": "2026-12-12",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -1631,6 +1631,25 @@
       "metricsDate": null
     },
     {
+      "id": "69cd6089bbb35613b25b",
+      "title": "日本の地理・地図オープンデータ完全ガイド ― 何が・どこに・どの形式で・どの条件で公開されているか",
+      "url": "https://qiita.com/givemegohan/items/69cd6089bbb35613b25b",
+      "category": "人気・注目記事",
+      "tags": [
+        "GIS",
+        "データ基盤"
+      ],
+      "collected": "2026-12-12",
+      "published": "2026-11-14",
+      "updated": "2026-11-26",
+      "summary": "標高・降水・地質などの公開データを、取得先、形式、利用条件、更新頻度で整理。",
+      "use": "調査着手時のデータ入手先一覧に使い、成果品の出典表記も整理する。",
+      "caveat": "確認できたいいねは3件。実務への関連性で選定。利用条件は配布元で再確認する。",
+      "likes": 3,
+      "stocks": null,
+      "metricsDate": "2026-12-12"
+    },
+    {
       "id": "6a2ed983fba09e432110",
       "title": "PLATEAU × OSM × 5mメッシュDEM で「坂道がつらい交通空白地」を3D可視化し、ブラウザ上で対策シミュレーションまで完結させる",
       "url": "https://qiita.com/ayago/items/6a2ed983fba09e432110",
@@ -2102,6 +2121,26 @@
       "likes": 109,
       "stocks": 94,
       "metricsDate": "2026-11-20"
+    },
+    {
+      "id": "8d1c16b2b23602164b56",
+      "title": "認知的ウォークスルーでUXをレビューできるようになる",
+      "url": "https://qiita.com/yagita-29/items/8d1c16b2b23602164b56",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "設計・要件定義",
+        "テスト・品質保証"
+      ],
+      "collected": "2026-12-12",
+      "published": "2026-12-10",
+      "updated": "2026-12-10",
+      "summary": "家計簿アプリの画面案を使い、初見の利用者が操作を選び結果を理解できるか、手順単位で点検する。",
+      "use": "浸水リスクマップで、初見の住民が住所検索から想定浸水深の確認まで進めるかを点検する。",
+      "caveat": "想定利用者とタスクを先に明示し、実利用者のテストと併用する。",
+      "likes": 9,
+      "stocks": null,
+      "metricsDate": "2026-12-12"
     },
     {
       "id": "8e12e4f1871233ef7169",
@@ -3552,6 +3591,26 @@
       "metricsDate": "2026-11-19"
     },
     {
+      "id": "ef0422b143a1a3f09f92",
+      "title": "説明できる古典画像処理を「スキル」として1000個持ち歩く ―― Physical AI のための自作ビジョン工房 Fullseye をつくっている話",
+      "url": "https://qiita.com/furuse-kazufumi/items/ef0422b143a1a3f09f92",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "画像解析",
+        "点群・3D",
+        "Python"
+      ],
+      "collected": "2026-12-12",
+      "published": "2026-08-30",
+      "updated": "2026-10-11",
+      "summary": "古典画像処理の機能を組み合わせられる自作基盤を紹介。LiDAR点群のユークリッドクラスタリングも扱う。",
+      "use": "河道の時系列点群で、地面を除いた後の点群をクラスタ化し、流木等の候補領域の抽出を試す。",
+      "caveat": "河川での実証は未確認。距離で変化する点密度や欠測に合わせ、現地写真を使って閾値を検証する。",
+      "likes": null,
+      "stocks": null,
+      "metricsDate": null
+    },
+    {
       "id": "f1b9ab396add42c98d3b",
       "title": "【論文ざっくり紹介】ByteTrack ～単純なアルゴリズムでSOTAを達成（2021年12月時点）～",
       "url": "https://qiita.com/tomo_v/items/f1b9ab396add42c98d3b",
@@ -3670,6 +3729,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "f4c8ae98e904a1611f18",
+      "title": "日本版の『妹に運転を教える』を作った〖個人開発〗",
+      "url": "https://qiita.com/gongcha/items/f4c8ae98e904a1611f18",
+      "category": "最新記事",
+      "tags": [
+        "GIS",
+        "点群・3D",
+        "可視化"
+      ],
+      "collected": "2026-12-12",
+      "published": "2026-12-11",
+      "updated": null,
+      "summary": "大阪・梅田のPLATEAU建物とOpenStreetMapの道路網・信号を組み合わせたブラウザー向け運転ゲーム。",
+      "use": "交差点改良案を説明する3Dシーンの試作に、建物モデルと道路グラフの統合手順を使う。",
+      "caveat": "交通容量や安全性を評価するには別途モデル検証が必要。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2026-12-12"
     },
     {
       "id": "f5ffb4d778f02c6f5aa7",
