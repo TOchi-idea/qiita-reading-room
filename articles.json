@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-12",
+  "exportedAt": "2026-12-13",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -244,6 +244,26 @@
       "likes": 36,
       "stocks": null,
       "metricsDate": "2026-11-29"
+    },
+    {
+      "id": "100d54f389c2869bc9f8",
+      "title": "AIが書いたコードはどこまで確認できたか — Codex・Claude CodeとQuality Gate",
+      "url": "https://qiita.com/dsol_kann/items/100d54f389c2869bc9f8",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "テスト・品質保証",
+        "設計・要件定義"
+      ],
+      "collected": "2026-12-13",
+      "published": "2026-12-09",
+      "updated": "2026-12-09",
+      "summary": "API変更を例に、着手前の受入条件の確認と、実装後のテスト・影響範囲の確認を段階ごとに示す。",
+      "use": "水理解析の前処理スクリプトを変更する際、欠測値・単位・既存入力への影響について合格条件を先に決める。",
+      "caveat": "受入条件の記載チェックと、実際の挙動の検証を両方行う。",
+      "likes": null,
+      "stocks": null,
+      "metricsDate": null
     },
     {
       "id": "11e56283a0fc7312baf5",
@@ -2958,6 +2978,25 @@
       "metricsDate": "2026-12-10"
     },
     {
+      "id": "c09119c8127949df0bf7",
+      "title": "国土数値情報を QGIS から探せるプラグイン「KSJ Browser」を作ったよ",
+      "url": "https://qiita.com/KEI_YAMA/items/c09119c8127949df0bf7",
+      "category": "人気・注目記事",
+      "tags": [
+        "GIS",
+        "データ基盤"
+      ],
+      "collected": "2026-12-13",
+      "published": "2026-12-03",
+      "updated": "2026-12-03",
+      "summary": "QGISのブラウザパネルから国土数値情報を地域・年度で探し、地図に追加するプラグイン。",
+      "use": "流域治水の説明図を作る際、対象地域の行政区域等をQGIS内で探す。",
+      "caveat": "使用したデータの年度と出典を成果品に記録する。",
+      "likes": 4,
+      "stocks": null,
+      "metricsDate": "2026-12-13"
+    },
+    {
       "id": "c308521e9faa304d1e44",
       "title": "p-medianと最大カバーをscipy.optimize.milpだけで解く：福井市の救急拠点を選び直す",
       "url": "https://qiita.com/takayuki_0127/items/c308521e9faa304d1e44",
@@ -3766,6 +3805,27 @@
       "summary": "新規。計算結果を任意の平面で切り、内部の圧力・流速分布を表示する手順。時間変化を同じ色範囲で比較する方法や、節点の履歴をCSVへ出す機能も紹介しています。",
       "use": "水理施設や構造物の解析結果を点検する道具の候補です。",
       "caveat": "断面表示は一次四面体要素の節点結果が対象です。",
+      "likes": null,
+      "stocks": null,
+      "metricsDate": null
+    },
+    {
+      "id": "f6fd261c319cb4556310",
+      "title": "産業用振動センサーデータを用いた高速フーリエ変換（FFT）と異常周波数検知アルゴリズムの実装",
+      "url": "https://qiita.com/NKKTechGlobal/items/f6fd261c319cb4556310",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "時系列・信号処理",
+        "異常検知",
+        "IoT・センサー",
+        "Python"
+      ],
+      "collected": "2026-12-13",
+      "published": "2026-10-09",
+      "updated": null,
+      "summary": "窓関数、FFT、3σの動的閾値を組み合わせる回転機械の振動解析をコード付きで解説。",
+      "use": "排水機場のポンプで、定常運転時の振動を周波数帯別に記録し、通常と異なるピークを点検候補にする。",
+      "caveat": "回転数・負荷・センサー取付位置をそろえて比較する。現地での検出性能は未確認。",
       "likes": null,
       "stocks": null,
       "metricsDate": null
