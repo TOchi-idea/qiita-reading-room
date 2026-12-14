@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-13",
+  "exportedAt": "2026-12-14",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -1367,6 +1367,26 @@
       "metricsDate": null
     },
     {
+      "id": "5775558597842d8997df",
+      "title": "〖QGIS〗PLATEAUのCityGMLをGeopackgeに変換して表示できる！",
+      "url": "https://qiita.com/koukita/items/5775558597842d8997df",
+      "category": "人気・注目記事",
+      "tags": [
+        "GIS",
+        "点群・3D",
+        "可視化"
+      ],
+      "collected": "2026-12-14",
+      "published": "2025-07-14",
+      "updated": "2025-12-24",
+      "summary": "PLATEAU GIS ConverterでCityGMLをGeoPackageに変換し、QGIS 3.44で3D表示する手順。",
+      "use": "浸水想定区域と建物を同じQGISプロジェクトに重ね、説明図の下図を作る。",
+      "caveat": "建物モデルの整備年、座標参照系、浸水深の基準を確認する。",
+      "likes": 4,
+      "stocks": null,
+      "metricsDate": "2026-12-14"
+    },
+    {
       "id": "5b0ea5059bbcc3fe53a5",
       "title": "M5Stackで自動車エンジンの振動を周波数分析する",
       "url": "https://qiita.com/_Moony/items/5b0ea5059bbcc3fe53a5",
@@ -2555,6 +2575,25 @@
       "metricsDate": null
     },
     {
+      "id": "a509e26ca5137f430b37",
+      "title": "〖検査〗Retention崩壊もWAF暴走もホスト追い越し破壊も防止する「Wear Leveling（ウェアレベリング）」テスト設計",
+      "url": "https://qiita.com/hk816/items/a509e26ca5137f430b37",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "テスト・品質保証",
+        "保守・運用"
+      ],
+      "collected": "2026-12-14",
+      "published": "2026-12-12",
+      "updated": null,
+      "summary": "SSD制御の寿命末期や書き込み競合をモックで再現するテスト設計例。",
+      "use": "水位観測のデータ収集系に、保存容量の上限、通信途絶、再送と新規受信の競合を模擬入力し、欠損や二重登録を検査する。",
+      "caveat": "記事はSSDの単体テスト例。観測系への転用では実機と通信経路も含めて確認する。",
+      "likes": 0,
+      "stocks": null,
+      "metricsDate": "2026-12-14"
+    },
+    {
       "id": "a552adc206d223f17c96",
       "title": "エンジニアなら知っておきたい「CVR」の正体。改善前に見るべき5つの数字",
       "url": "https://qiita.com/yuonozawa/items/a552adc206d223f17c96",
@@ -2956,6 +2995,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "bc51968eefb968a61bde",
+      "title": "9つの観点でイレギュラーなケースを出させ、約 700 件のテスト仕様を AI と数日で作った",
+      "url": "https://qiita.com/tatsuya_nojima2/items/bc51968eefb968a61bde",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "テスト・品質保証",
+        "生成AI"
+      ],
+      "collected": "2026-12-14",
+      "published": "2026-12-11",
+      "updated": null,
+      "summary": "仕様上の決まりに番号を付け、9つの観点で例外操作を洗い出し、テストとの紐付けを確認する事例。",
+      "use": "観測データの前処理仕様に番号を付け、欠測・重複・時刻逆転をどのテストで検証するか対応表にする。",
+      "caveat": "件数は著者の事例。件数だけでなく各仕様に対応する検証の有無を確認する。",
+      "likes": 4,
+      "stocks": null,
+      "metricsDate": "2026-12-14"
     },
     {
       "id": "bf3408a1ee02ddf6ede1",
