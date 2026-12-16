@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-15",
+  "exportedAt": "2026-12-16",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -204,6 +204,27 @@
       "metricsDate": null
     },
     {
+      "id": "0a82258c09050c34bd68",
+      "title": "UnitreeGo2を触る第3弾〖WebRTCで開発編〗",
+      "url": "https://qiita.com/matsutomato/items/0a82258c09050c34bd68",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "ロボティクス",
+        "点群・3D",
+        "可視化",
+        "Python"
+      ],
+      "collected": "2026-12-16",
+      "published": "2026-08-28",
+      "updated": "2026-08-28",
+      "summary": "ロボットのLiDAR点群をFlaskとThree.jsでブラウザー表示し、CSVで保存・再読込する実装。",
+      "use": "巡視時に取得した点群をその場で表示し、護岸や構造物まわりの欠測箇所を確認する試作に応用する。",
+      "caveat": "現地測量精度は未確認。点群の座標基準と時刻同期は別途検証する。",
+      "likes": null,
+      "stocks": null,
+      "metricsDate": null
+    },
+    {
       "id": "0ae65391357436f182d1",
       "title": "AI レビューで開発を止めない：指摘 673 件の仕分けから作った「直す基準」と 3 レビュアー体制",
       "url": "https://qiita.com/yoshiki-utsumi/items/0ae65391357436f182d1",
@@ -346,6 +367,26 @@
       "likes": 24,
       "stocks": 17,
       "metricsDate": "2026-11-11"
+    },
+    {
+      "id": "16fd5788ee690069a736",
+      "title": "既存画面の小さなほつれは、UI/UX 改善の途中で直す",
+      "url": "https://qiita.com/t-kajimoto/items/16fd5788ee690069a736",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "設計・要件定義",
+        "テスト・品質保証"
+      ],
+      "collected": "2026-12-16",
+      "published": "2026-12-14",
+      "updated": "2026-12-15",
+      "summary": "設定画面への検索機能追加を機に、画面の表示制御と画面名の不整合を整理した実例。",
+      "use": "水害リスクマップの検索機能改修時に、画面タイトル、パンくず、凡例で同じ名称・用語を使っているか照合する。",
+      "caveat": "12月15日更新の具体的な版差分は未確認。",
+      "likes": 7,
+      "stocks": null,
+      "metricsDate": "2026-12-16"
     },
     {
       "id": "17c16bebfd572213e0a7",
@@ -2140,6 +2181,27 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "86e088cef51e29adc819",
+      "title": "自治体などが実施する航空レーザ測量のTextファイルをLAZに一括変換する",
+      "url": "https://qiita.com/koukita/items/86e088cef51e29adc819",
+      "category": "人気・注目記事",
+      "tags": [
+        "点群・3D",
+        "GIS",
+        "Python",
+        "自動化"
+      ],
+      "collected": "2026-12-16",
+      "published": "2025-07-13",
+      "updated": "2025-12-21",
+      "summary": "航空レーザ測量成果のテキスト点群をLAZに一括変換し、GISで扱う手順。",
+      "use": "複数地区の航空レーザ測量成果をQGISで比較するための前処理に使う。",
+      "caveat": "変換前に座標系、XYZの並び、単位、点の分類を確認する。",
+      "likes": 2,
+      "stocks": null,
+      "metricsDate": "2026-12-16"
     },
     {
       "id": "88964c1ab748f7567c4a",
