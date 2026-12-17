@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-16",
+  "exportedAt": "2026-12-17",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -531,6 +531,26 @@
       "likes": 8,
       "stocks": 9,
       "metricsDate": "2026-11-20"
+    },
+    {
+      "id": "1cd839baf9ff3eaa63c8",
+      "title": "西宮とパースから見る日豪の港｜Pythonでコンテナ取扱量を比べてみた",
+      "url": "https://qiita.com/tftigers/items/1cd839baf9ff3eaa63c8",
+      "category": "人気・注目記事",
+      "tags": [
+        "Python",
+        "統計・データ分析",
+        "可視化"
+      ],
+      "collected": "2026-12-17",
+      "published": "2026-12-06",
+      "updated": null,
+      "summary": "日豪30地域と港の対応を整理し、確認できた港のコンテナ取扱量をPythonで可視化した。",
+      "use": "複数自治体にまたがる施設を比較する際、行政区域と施設の対応表を作り、同じ施設を二重集計しない。",
+      "caveat": "記事のいいねは0件。交通・港湾データの実務上の関連性で選定。比較時は対象年と単位をそろえる。",
+      "likes": 0,
+      "stocks": null,
+      "metricsDate": "2026-12-17"
     },
     {
       "id": "1dd504a729709e0690ff",
@@ -2737,6 +2757,25 @@
       "metricsDate": null
     },
     {
+      "id": "a7100996dcff690a5ded",
+      "title": "設計は意思決定。ほぼやり直しの手戻りを経て学んだこと",
+      "url": "https://qiita.com/Gaakuu/items/a7100996dcff690a5ded",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "設計・要件定義"
+      ],
+      "collected": "2026-12-17",
+      "published": "2026-12-02",
+      "updated": "2026-12-02",
+      "summary": "設計の手戻りを振り返り、仕様の充足に加えて、保守性や性能など何を優先するかを考える。",
+      "use": "解析モデルを選ぶ際、再現精度、計算時間、更新のしやすさの優先順位と採用理由をレビュー前に記録する。",
+      "caveat": "優先順位は成果の用途や更新頻度に合わせて決める。",
+      "likes": 23,
+      "stocks": null,
+      "metricsDate": "2026-12-17"
+    },
+    {
       "id": "a7ff0c22007c201a18fe",
       "title": "QGISで河川の上流からラベル番号をつける",
       "url": "https://qiita.com/Yfuruchin/items/a7ff0c22007c201a18fe",
@@ -3890,6 +3929,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "f257436fdf968254f1b5",
+      "title": "ETロボコンの設計書レビューツールをつくってみた〖前編〗",
+      "url": "https://qiita.com/amiyamamoto/items/f257436fdf968254f1b5",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "ロボティクス",
+        "技術文書・知識共有",
+        "生成AI"
+      ],
+      "collected": "2026-12-17",
+      "published": "2026-12-15",
+      "updated": null,
+      "summary": "ETロボコンの設計書レビューを支援するツールの開発事例。",
+      "use": "河川の解析計画書で、仕様の条項と計画書の該当節を対応づけ、根拠や設定値の記載漏れを人が確認するための補助にする。",
+      "caveat": "記事はロボコンの事例。土木への適用精度は未確認。判断根拠は原文を確認する。",
+      "likes": 11,
+      "stocks": null,
+      "metricsDate": "2026-12-17"
     },
     {
       "id": "f2e2d1006407a4d5f28e",
