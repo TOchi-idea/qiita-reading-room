@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-17",
+  "exportedAt": "2026-12-18",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -1388,6 +1388,26 @@
       "metricsDate": null
     },
     {
+      "id": "49edc48da325397d0358",
+      "title": "OpenRCFでLiDAR LD19の点群を読む",
+      "url": "https://qiita.com/sekky0816/items/49edc48da325397d0358",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "ロボティクス",
+        "IoT・センサー",
+        "点群・3D"
+      ],
+      "collected": "2026-12-18",
+      "published": "2025-03-11",
+      "updated": "2025-03-12",
+      "summary": "LD19の点群を読み取り、CRC8でデータを確認し、OpenRCFのシミュレーターに表示する実装。",
+      "use": "狭い排水施設の試験計測で、簡易LiDARの断面表示を使い、設置位置による死角を現地で確かめる。",
+      "caveat": "構造物の寸法計測に使う場合は計測距離や精度を既知寸法で別途検証する。",
+      "likes": 0,
+      "stocks": null,
+      "metricsDate": "2026-12-18"
+    },
+    {
       "id": "518e860a1d7c336d8f3d",
       "title": "Google Earth EngineとColabによる衛星画像解析入門",
       "url": "https://qiita.com/takubb/items/518e860a1d7c336d8f3d",
@@ -2141,6 +2161,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "7dfa7ff626b28c34a050",
+      "title": "連載まとめ:自分のレビュー観点チェックリスト",
+      "url": "https://qiita.com/sunSmaaaaart/items/7dfa7ff626b28c34a050",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "設計・要件定義",
+        "テスト・品質保証"
+      ],
+      "collected": "2026-12-18",
+      "published": "2026-12-11",
+      "updated": null,
+      "summary": "Javaの設計・コードレビューの観点を、命名、型、初期化、欠損の扱いなどで整理。",
+      "use": "水理解析の前処理コードで、水位と水深を名前や型で区別し、欠測時の扱いをチェック項目に入れる。",
+      "caveat": "記事はJavaの例。型で区別できない環境では単位や欠測規則をテストで確認する。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2026-12-18"
     },
     {
       "id": "814e1ee9819790512acd",
@@ -4070,6 +4110,25 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "f8b8f97336cea066e0e7",
+      "title": "わたしのQGIS令和最新版",
+      "url": "https://qiita.com/natsukino8/items/f8b8f97336cea066e0e7",
+      "category": "人気・注目記事",
+      "tags": [
+        "GIS",
+        "生成AI"
+      ],
+      "collected": "2026-12-18",
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "summary": "QGISとMapsukeを併用する際に、地物情報、レイヤ、保存など頻用する手動操作を残して画面を整理した事例。",
+      "use": "河川台帳の閲覧や属性確認に必要な操作を選び、用途別のQGISプロファイルを検討する。",
+      "caveat": "5件は12月17日に確認した記事表示。12月18日の最新値は未確認。",
+      "likes": 5,
+      "stocks": null,
+      "metricsDate": "2026-12-17"
     },
     {
       "id": "f92e30ebaaf2c2f7b354",
