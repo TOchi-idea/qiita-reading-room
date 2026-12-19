@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-18",
+  "exportedAt": "2026-12-19",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -1876,6 +1876,26 @@
       "metricsDate": "2026-11-08"
     },
     {
+      "id": "6d17315cd89615ff0bdc",
+      "title": "点群データとは？建設・測量で使う仕組み・座標系・精度を解説",
+      "url": "https://qiita.com/Seikyo/items/6d17315cd89615ff0bdc",
+      "category": "人気・注目記事",
+      "tags": [
+        "点群・3D",
+        "GIS",
+        "計測・校正"
+      ],
+      "collected": "2026-12-19",
+      "published": "2026-08-18",
+      "updated": "2026-08-18",
+      "summary": "建設・測量の点群データについて、形式、座標系、精度などの基礎を整理。",
+      "use": "異なる年度の河道点群を比較する前に、座標系、標高基準、測量精度を成果メタデータから確認する。",
+      "caveat": "記事のいいねは2件。測量実務との関連性で選定。",
+      "likes": 2,
+      "stocks": null,
+      "metricsDate": "2026-12-19"
+    },
+    {
       "id": "708c08f0b09a39b4cff5",
       "title": "AS_sniperでCSV出力のない画面からAI-OCR用の画像を定期収集する",
       "url": "https://qiita.com/okamasaya/items/708c08f0b09a39b4cff5",
@@ -2958,6 +2978,27 @@
       "metricsDate": null
     },
     {
+      "id": "aee899b39044ba155e62",
+      "title": "AI に書かせた技術書を9回レビューした記録（指摘302件）— こわかったのは「確認したつもり」の4件でした",
+      "url": "https://qiita.com/takuwan_lab/items/aee899b39044ba155e62",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "技術文書・知識共有",
+        "テスト・品質保証",
+        "生成AI"
+      ],
+      "collected": "2026-12-19",
+      "published": "2026-09-24",
+      "updated": "2026-09-26",
+      "summary": "技術書のレビューを9回行い、確認手順自体が誤っていた事例を整理。",
+      "use": "技術報告書の照査で、確認済みの印に加え、参照した原資料と検証手順を記録する。",
+      "caveat": "件数は著者の事例。設計値や解析結果は原資料・実行結果で検証する。",
+      "likes": null,
+      "stocks": null,
+      "metricsDate": null
+    },
+    {
       "id": "af92619297d5563f2a0e",
       "title": "Pyxel 3.0でPythonから3Dモデルを動かす",
       "url": "https://qiita.com/kitao/items/af92619297d5563f2a0e",
@@ -3909,6 +3950,25 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "f17f8e524cd3bd9e8c65",
+      "title": "Copilotで作る水耕栽培IoTの第一歩 〜環境モニタリングと日誌アプリを作って気づいたこと〜",
+      "url": "https://qiita.com/punico/items/f17f8e524cd3bd9e8c65",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "IoT・センサー",
+        "データ基盤"
+      ],
+      "collected": "2026-12-19",
+      "published": "2026-12-05",
+      "updated": null,
+      "summary": "水耕栽培の環境モニタリングと作業日誌を結び付ける試作。",
+      "use": "河川の水位・濁度時系列に、センサー清掃や交換時刻を重ね、観測値の段差を調べる。",
+      "caveat": "現地適用では機器時計と日誌の時刻基準を統一し、欠測も記録する。",
+      "likes": 4,
+      "stocks": null,
+      "metricsDate": "2026-12-19"
     },
     {
       "id": "f1b9ab396add42c98d3b",
