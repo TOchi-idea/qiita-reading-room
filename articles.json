@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-19",
+  "exportedAt": "2026-12-20",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -1406,6 +1406,26 @@
       "likes": 0,
       "stocks": null,
       "metricsDate": "2026-12-18"
+    },
+    {
+      "id": "50ae1cdc4b0dd03ed56a",
+      "title": "AIレビューに全部投げない：レビュー観点を4つに仕分ける（TODOコメントの検査例つき）",
+      "url": "https://qiita.com/mine_take/items/50ae1cdc4b0dd03ed56a",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "テスト・品質保証",
+        "設計・要件定義"
+      ],
+      "collected": "2026-12-20",
+      "published": "2026-12-16",
+      "updated": "2026-12-16",
+      "summary": "レビュー観点を型検査やテスト、ルールでの検出、文脈の確認、人の判断に振り分ける。",
+      "use": "水理解析の照査で、単位・空欄・欠測コードは機械で検査し、境界条件の妥当性は担当者が判断する。",
+      "caveat": "機械検査の対象と判定基準を先に明記する。",
+      "likes": 0,
+      "stocks": null,
+      "metricsDate": "2026-12-20"
     },
     {
       "id": "518e860a1d7c336d8f3d",
@@ -2836,6 +2856,25 @@
       "metricsDate": "2026-12-17"
     },
     {
+      "id": "a7e726fee241b25c029f",
+      "title": "点群 (point cloud) を扱うニューラルネットワークの系譜",
+      "url": "https://qiita.com/shngt/items/a7e726fee241b25c029f",
+      "category": "人気・注目記事",
+      "tags": [
+        "点群・3D",
+        "機械学習"
+      ],
+      "collected": "2026-12-20",
+      "published": "2019-12-19",
+      "updated": "2019-12-19",
+      "summary": "PointNet系とPointConvを題材に、順序のない疎な点群をニューラルネットワークで扱う考え方を解説。",
+      "use": "河道点群の地表・植生分類に向け、局所的な形状と点密度の違いを扱えるモデルを比較する。",
+      "caveat": "参照した記事ページのいいね表示は20件。取得元はキャッシュで、現在値は未確認。",
+      "likes": 20,
+      "stocks": null,
+      "metricsDate": "2026-12-20"
+    },
+    {
       "id": "a7ff0c22007c201a18fe",
       "title": "QGISで河川の上流からラベル番号をつける",
       "url": "https://qiita.com/Yfuruchin/items/a7ff0c22007c201a18fe",
@@ -3238,6 +3277,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "bbec4d07009bf6093f2e",
+      "title": "ロボコンで使えそうな2D LiDAR実機比較",
+      "url": "https://qiita.com/kzs321kzs/items/bbec4d07009bf6093f2e",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "ロボティクス",
+        "点群・3D",
+        "計測・校正"
+      ],
+      "collected": "2026-12-20",
+      "published": "2025-12-04",
+      "updated": "2025-12-05",
+      "summary": "ロボコン用の複数機種のLiDARを実機で比較した記録。",
+      "use": "護岸や排水施設の近接計測の予備試験で、対象までの距離や表面の濡れ具合を変えて欠測を比較する。",
+      "caveat": "ロボコンでの検証。屋外・水際での計測性能は現地条件で確認する。",
+      "likes": 6,
+      "stocks": null,
+      "metricsDate": "2026-12-20"
     },
     {
       "id": "bc51968eefb968a61bde",
