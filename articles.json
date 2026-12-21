@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-20",
+  "exportedAt": "2026-12-21",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -285,6 +285,26 @@
       "likes": 36,
       "stocks": null,
       "metricsDate": "2026-11-29"
+    },
+    {
+      "id": "0fb70d28822b86d019c8",
+      "title": "SLAM入門 (5) Iterative Closest Point (ICP)",
+      "url": "https://qiita.com/sekiguchi92/items/0fb70d28822b86d019c8",
+      "category": "人気・注目記事",
+      "tags": [
+        "点群・3D",
+        "ロボティクス",
+        "数値解析"
+      ],
+      "collected": "2026-12-21",
+      "published": "2022-03-09",
+      "updated": null,
+      "summary": "現在と過去のLiDARスキャンの最近傍点間距離を減らして姿勢を推定するICPの解説。",
+      "use": "時期の異なる河道点群を比較する前に、動いていない護岸などで位置合わせし、残差を評価する。",
+      "caveat": "初期位置と重複範囲を確認し、変動した河床を基準から外す。指標はキャッシュ表示。",
+      "likes": 10,
+      "stocks": null,
+      "metricsDate": "2026-12-21"
     },
     {
       "id": "100d54f389c2869bc9f8",
@@ -1386,6 +1406,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "4975c2fc8aaad1926f5e",
+      "title": "AIにテストケースを書かせたら件数だけ増えた。先に決めるテスト観点表の作り方",
+      "url": "https://qiita.com/nasubi_se_tools/items/4975c2fc8aaad1926f5e",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "テスト・品質保証",
+        "設計・要件定義"
+      ],
+      "collected": "2026-12-21",
+      "published": "2026-12-19",
+      "updated": "2026-12-19",
+      "summary": "勤怠申請を例に、境界値、異常系、状態遷移、データ整合性などの観点を先に決める方法。",
+      "use": "水位データの取り込みで、閾値の前後、欠測、重複、再送失敗を条件・期待結果・根拠とともに表にする。",
+      "caveat": "実行結果は別途検証する。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2026-12-21"
     },
     {
       "id": "49edc48da325397d0358",
