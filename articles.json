@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-21",
+  "exportedAt": "2026-12-22",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -1245,6 +1245,26 @@
       "metricsDate": null
     },
     {
+      "id": "3e5c745a245123aef822",
+      "title": "DBSCANによるLiDARから得た点群のクラスタリング（C++）",
+      "url": "https://qiita.com/pei_pei_/items/3e5c745a245123aef822",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "点群・3D",
+        "ロボティクス",
+        "数値解析"
+      ],
+      "collected": "2026-12-22",
+      "published": "2025-03-10",
+      "updated": "2025-03-11",
+      "summary": "ROS 2と2D LiDARを使い、近傍半径と点数に基づくDBSCANで点群をまとめる実装。",
+      "use": "排水施設の固定LiDARで、平常時の壁面などを除いた点群から漂着物候補を抽出する予備試験に使う。",
+      "caveat": "距離によって点密度が変わるため、検出距離別に半径と最小点数を調整し、目視結果で検証する。",
+      "likes": 2,
+      "stocks": null,
+      "metricsDate": "2026-12-22"
+    },
+    {
       "id": "3ea57a7ee6dbff1df6e6",
       "title": "レビューコメントにラベルをつけるだけで開発効率があがって幸せになれそうな話",
       "url": "https://qiita.com/godgarden/items/3ea57a7ee6dbff1df6e6",
@@ -2014,6 +2034,25 @@
       "likes": 0,
       "stocks": null,
       "metricsDate": "2026-12-10"
+    },
+    {
+      "id": "72723ed62814ec559d09",
+      "title": "点群謎 ～クリスマスツリーを復元せよ～",
+      "url": "https://qiita.com/Nukkkkkko/items/72723ed62814ec559d09",
+      "category": "人気・注目記事",
+      "tags": [
+        "点群・3D",
+        "可視化"
+      ],
+      "collected": "2026-12-22",
+      "published": "2026-12-19",
+      "updated": "2026-12-19",
+      "summary": "分かれた点群を統合して形状を復元する題材で、点群の基本を紹介。",
+      "use": "複数スキャンの統合を若手に説明する際、統合前後の形状を見比べる演習の参考にする。",
+      "caveat": "入門の題材。測量精度の評価は基準点と残差で別途行う。",
+      "likes": 3,
+      "stocks": null,
+      "metricsDate": "2026-12-22"
     },
     {
       "id": "75ada244f3d93a7156b7",
