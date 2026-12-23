@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-22",
+  "exportedAt": "2026-12-23",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -449,6 +449,26 @@
       "metricsDate": null
     },
     {
+      "id": "18ed8107d842ecd78f36",
+      "title": "定期ジョブが87件に増えたので、空回りを月1回監査することにした",
+      "url": "https://qiita.com/daylami/items/18ed8107d842ecd78f36",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "保守・運用",
+        "自動化"
+      ],
+      "collected": "2026-12-23",
+      "published": "2026-12-21",
+      "updated": null,
+      "summary": "87件の定期ジョブを頻度、直近の成果、重複で棚卸しした事例。",
+      "use": "データ収集や帳票作成の定期処理を一覧にし、最終成功日と成果物の有無を記録する。",
+      "caveat": "停止や頻度変更の判断には、低頻度でも重要な処理が含まれるか確認する。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2026-12-23"
+    },
+    {
       "id": "190de25a79701baa4122",
       "title": "「進める」ための会議のルール、Markdownテンプレート",
       "url": "https://qiita.com/e99h2121/items/190de25a79701baa4122",
@@ -753,6 +773,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "2456b6a79bdca11a61b1",
+      "title": "〖New Relic〗わざと暴走させたBedrockに4分で気づけた！直すとコストは約91%減",
+      "url": "https://qiita.com/KyoyaNishida/items/2456b6a79bdca11a61b1",
+      "category": "最新記事",
+      "tags": [
+        "保守・運用",
+        "データ基盤",
+        "生成AI"
+      ],
+      "collected": "2026-12-23",
+      "published": "2026-12-22",
+      "updated": null,
+      "summary": "API呼び出しを意図的に増やし、New Relicによる検知と通知を試した。通知が届かなかった試行も記録。",
+      "use": "観測データ収集で再試行が急増したときに検知できるか、試験環境で呼び出し件数と通知到達を確認する。",
+      "caveat": "公開時刻と更新日は未確認。通知まで約4分は著者の試験条件での結果。",
+      "likes": 14,
+      "stocks": null,
+      "metricsDate": "2026-12-23"
     },
     {
       "id": "25246542caf63d96c2c3",
@@ -4388,6 +4428,26 @@
       "likes": 5,
       "stocks": 7,
       "metricsDate": "2026-11-25"
+    },
+    {
+      "id": "fa45564189d8b65fd063",
+      "title": "点群のファイル形式，特にCOPCについて理解する",
+      "url": "https://qiita.com/jtagusari/items/fa45564189d8b65fd063",
+      "category": "人気・注目記事",
+      "tags": [
+        "点群・3D",
+        "GIS",
+        "データ基盤"
+      ],
+      "collected": "2026-12-23",
+      "published": "2024-02-13",
+      "updated": null,
+      "summary": "LAS、LAZ、COPCの関係を整理し、QGISで点群を読み込んだ際の変換を観察。",
+      "use": "広域の航空レーザ点群で必要範囲を読み出す用途にCOPCを比較検討する。",
+      "caveat": "指標はキャッシュ表示。変換後に座標参照系や点の属性を照合する。",
+      "likes": 6,
+      "stocks": null,
+      "metricsDate": "2026-12-23"
     },
     {
       "id": "fa50cc82e49b24925fe3",
