@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-23",
+  "exportedAt": "2026-12-24",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -1425,6 +1425,26 @@
       "likes": 18,
       "stocks": 8,
       "metricsDate": "2026-12-06"
+    },
+    {
+      "id": "45323d7973cf93aad340",
+      "title": "技術文書をAIが使える情報資産にするために、Markdown化を始めた話",
+      "url": "https://qiita.com/Lambry/items/45323d7973cf93aad340",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "技術文書・知識共有",
+        "生成AI"
+      ],
+      "collected": "2026-12-24",
+      "published": "2026-12-15",
+      "updated": "2026-12-15",
+      "summary": "ExcelやPowerPointの図形や複数シートの情報が読み取りにくい経験から、新規文書をMarkdownで作成した個人の試行。",
+      "use": "水理解析の条件表に、出典、単位、採用理由を付けたテキストの索引を作り、引き継ぎ時に根拠を追えるようにする。",
+      "caveat": "個人の試行で定量評価は未実施。原資料と対応づけて管理する。",
+      "likes": null,
+      "stocks": null,
+      "metricsDate": null
     },
     {
       "id": "4667862ce6062cb9ebdb",
@@ -2897,6 +2917,25 @@
       "metricsDate": null
     },
     {
+      "id": "a36a843a72fda37df92f",
+      "title": "SAR干渉画像が欲しい男の奮闘記",
+      "url": "https://qiita.com/nemiko007/items/a36a843a72fda37df92f",
+      "category": "人気・注目記事",
+      "tags": [
+        "SAR",
+        "衛星データ"
+      ],
+      "collected": "2026-12-24",
+      "published": "2023-12-23",
+      "updated": "2023-12-26",
+      "summary": "SAR干渉画像の入手先としてINSAR Browserなどを紹介。",
+      "use": "堤防周辺の地盤変動を調べる際、対象地点を覆う干渉画像の有無を確認する。",
+      "caveat": "過去記事のため提供範囲を確認し、干渉画像の判読は観測方向やコヒーレンスを踏まえる。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2026-12-24"
+    },
+    {
       "id": "a3e61d886f389154abe7",
       "title": "Parquetの圧縮レベルはどこまで上げるべき？ZSTDで実測比較",
       "url": "https://qiita.com/toolstudio22/items/a3e61d886f389154abe7",
@@ -3273,6 +3312,26 @@
       "summary": "新規候補。Strykerでコードの条件式を少し変え、AIが書いたテストが誤りを検出できるか確認する事例。",
       "use": "水位警報のしきい値ちょうどで、判定を > から >= に変えたらテストが失敗するか確認する案。",
       "caveat": "最新記事の対象は 11月9日8:00〜11月10日8:00（日本時間） です。Qiitaの期間指定検索を取得できなかったため、最新枠には公開日を確認できた候補を載せています。公開時刻と、期間内の実質的な更新は未確認です。",
+      "likes": null,
+      "stocks": null,
+      "metricsDate": null
+    },
+    {
+      "id": "b58add205e832e97ab03",
+      "title": "[Meep] オープンソースのFDTDシミュレータで、リング共振器のシミュレーションを試してみよう",
+      "url": "https://qiita.com/Cybernet_Photonics/items/b58add205e832e97ab03",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "数値解析",
+        "Python",
+        "可視化"
+      ],
+      "collected": "2026-12-24",
+      "published": "2025-12-23",
+      "updated": "2026-01-25",
+      "summary": "Meepで光学共振器の透過・ドロップスペクトルと共振時の電場分布を計算する実装。",
+      "use": "水理模型の周期応答を検証する際、周波数別の応答とピーク時の空間分布を併せて示す。",
+      "caveat": "水理への転用は結果の整理手順。物理モデルと境界条件は別途設定する。",
       "likes": null,
       "stocks": null,
       "metricsDate": null
