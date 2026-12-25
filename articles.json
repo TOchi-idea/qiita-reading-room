@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-24",
+  "exportedAt": "2026-12-25",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -2956,6 +2956,26 @@
       "metricsDate": null
     },
     {
+      "id": "a40f5fc35e5761c85942",
+      "title": "設計の重要性、むしろ高まっていませんか？",
+      "url": "https://qiita.com/IshitaTakeshi/items/a40f5fc35e5761c85942",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "設計・要件定義",
+        "テスト・品質保証"
+      ],
+      "collected": "2026-12-25",
+      "published": "2026-12-24",
+      "updated": "2026-12-24",
+      "summary": "継続運用するソフトウェアでは、各部分を分離して検証できる設計が重要だと論じる。",
+      "use": "観測データの取得、品質判定、図化を分け、各工程の入力・出力と検証条件を記録する。",
+      "caveat": "公開日は確認済み。厳密な公開時刻と同日の版差分は未確認。",
+      "likes": 14,
+      "stocks": null,
+      "metricsDate": "2026-12-25"
+    },
+    {
       "id": "a509e26ca5137f430b37",
       "title": "〖検査〗Retention崩壊もWAF暴走もホスト追い越し破壊も防止する「Wear Leveling（ウェアレベリング）」テスト設計",
       "url": "https://qiita.com/hk816/items/a509e26ca5137f430b37",
@@ -3534,6 +3554,26 @@
       "likes": 4,
       "stocks": null,
       "metricsDate": "2026-12-13"
+    },
+    {
+      "id": "c22629167d68b0a03bae",
+      "title": "Rvizに表示されている点群を選択し，選択した点群情報をpublishする",
+      "url": "https://qiita.com/kazuki21057/items/c22629167d68b0a03bae",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "点群・3D",
+        "ロボティクス",
+        "可視化"
+      ],
+      "collected": "2026-12-25",
+      "published": "2019-12-24",
+      "updated": "2019-12-24",
+      "summary": "RVizで選択した点群を別処理へ渡せるようにプラグインを修正した報告。",
+      "use": "河道点群から選んだ護岸や河床の一部を、断面抽出や時期比較へ渡す操作を試作する。",
+      "caveat": "記事はROS Kinetic環境。現行環境との互換性と座標系は別途確認する。",
+      "likes": null,
+      "stocks": null,
+      "metricsDate": null
     },
     {
       "id": "c308521e9faa304d1e44",
@@ -4407,6 +4447,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "f79969ff2441d447af67",
+      "title": "LiDARからくるパケットを解析する",
+      "url": "https://qiita.com/k1ch1/items/f79969ff2441d447af67",
+      "category": "人気・注目記事",
+      "tags": [
+        "点群・3D",
+        "IoT・センサー",
+        "自動化"
+      ],
+      "collected": "2026-12-25",
+      "published": "2023-12-08",
+      "updated": null,
+      "summary": "Velodyne VLP-16のUDPデータから点群を構成する手順。",
+      "use": "連続LiDAR観測で、ビューアーを介さず原データからフレームを生成する前処理を検討する。",
+      "caveat": "機種別の仕様、欠落パケット、タイムスタンプの扱いを確認する。",
+      "likes": 4,
+      "stocks": null,
+      "metricsDate": "2026-12-25"
     },
     {
       "id": "f8b8f97336cea066e0e7",
