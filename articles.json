@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-25",
+  "exportedAt": "2026-12-26",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -1709,6 +1709,25 @@
       "metricsDate": null
     },
     {
+      "id": "5ef18060cb45fe6975ec",
+      "title": "〖QEP 431〗QGIS 公式プラグインリポジトリが大きく変わる！？",
+      "url": "https://qiita.com/Geo-Jagaimo/items/5ef18060cb45fe6975ec",
+      "category": "人気・注目記事",
+      "tags": [
+        "GIS",
+        "保守・運用"
+      ],
+      "collected": "2026-12-26",
+      "published": "2026-12-21",
+      "updated": null,
+      "summary": "QGISの公式プラグインリポジトリに関する改善提案QEP 431を紹介。",
+      "use": "共有QGISプロジェクトで使うプラグインの入手先、版、依存関係を一覧にする。",
+      "caveat": "記事は提案の紹介。採否や実装状況はQGISの一次情報で確認する。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2026-12-26"
+    },
+    {
       "id": "61cdbce80785eaf28349",
       "title": "ディープラーニングで音声分類",
       "url": "https://qiita.com/cvusk/items/61cdbce80785eaf28349",
@@ -2034,6 +2053,26 @@
       "likes": 2,
       "stocks": null,
       "metricsDate": "2026-12-19"
+    },
+    {
+      "id": "6fa9cf2bb129421cd671",
+      "title": "〖SAR解析〗SNAPを触ってみる前にデータの中身を見る（Sentinel-1 Level-1（GRD））",
+      "url": "https://qiita.com/LocationTech/items/6fa9cf2bb129421cd671",
+      "category": "人気・注目記事",
+      "tags": [
+        "SAR",
+        "衛星データ",
+        "画像解析"
+      ],
+      "collected": "2026-12-26",
+      "published": "2025-12-25",
+      "updated": "2025-12-25",
+      "summary": "Sentinel-1 Level-1 GRDのSAFEパッケージの構成を、SNAPで処理する前に確認する入門。",
+      "use": "洪水前後の衛星画像を比較する際、入力ファイルと観測条件を確認する。",
+      "caveat": "いいね数はキャッシュ表示。浸水判読の精度は個別に検証する。",
+      "likes": 4,
+      "stocks": null,
+      "metricsDate": "2026-12-26"
     },
     {
       "id": "708c08f0b09a39b4cff5",
@@ -3152,6 +3191,26 @@
       "likes": 19,
       "stocks": 14,
       "metricsDate": "2026-11-20"
+    },
+    {
+      "id": "aac8be1421a1a7bbfdf8",
+      "title": "Claude Codeに設計書を渡すだけでは足りなかった 〜実装・レビュー・テストで気づいたAIへの伝え方〜",
+      "url": "https://qiita.com/hotaru_sinrei/items/aac8be1421a1a7bbfdf8",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "テスト・品質保証",
+        "設計・要件定義"
+      ],
+      "collected": "2026-12-26",
+      "published": "2026-12-23",
+      "updated": "2026-12-23",
+      "summary": "設計書どおりに動いても既存の共通処理と重複した実装が生まれた事例を報告。",
+      "use": "解析前処理を改修するときは、再利用する処理、変更範囲、試験条件を依頼時に明示する。",
+      "caveat": "既存処理への影響は差分レビューとテストで確認する。",
+      "likes": 24,
+      "stocks": null,
+      "metricsDate": "2026-12-26"
     },
     {
       "id": "ac6a6d66a20520f129e6",
