@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-26",
+  "exportedAt": "2026-12-27",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -1528,6 +1528,27 @@
       "metricsDate": "2026-12-18"
     },
     {
+      "id": "50a6b0ae6cb90469a544",
+      "title": "論文 “On the Detectability of Conflict” を再現してみた (1/3) — 火災検出編",
+      "url": "https://qiita.com/LocationTech/items/50a6b0ae6cb90469a544",
+      "category": "人気・注目記事",
+      "tags": [
+        "衛星データ",
+        "防災",
+        "統計・データ分析",
+        "Python"
+      ],
+      "collected": "2026-12-27",
+      "published": "2026-12-24",
+      "updated": "2026-12-25",
+      "summary": "公開衛星データFIRMSの火災検出を時系列・空間統計で検証する論文の追試。",
+      "use": "山火事後の流域調査で、火災検出点と流域界を重ね、現地確認する支流の候補を絞る。",
+      "caveat": "火災検出点から焼失範囲や土砂流出量は直接求められない。既存資料や現地調査で確認する。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2026-12-27"
+    },
+    {
       "id": "50ae1cdc4b0dd03ed56a",
       "title": "AIレビューに全部投げない：レビュー観点を4つに仕分ける（TODOコメントの検査例つき）",
       "url": "https://qiita.com/mine_take/items/50ae1cdc4b0dd03ed56a",
@@ -2401,6 +2422,26 @@
       "metricsDate": "2026-12-18"
     },
     {
+      "id": "7e16ce6b913b42320a15",
+      "title": "ロボットに変身する AR を Claude Code で作った",
+      "url": "https://qiita.com/rioriver/items/7e16ce6b913b42320a15",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "画像解析",
+        "点群・3D",
+        "可視化"
+      ],
+      "collected": "2026-12-27",
+      "published": "2026-12-03",
+      "updated": "2026-12-04",
+      "summary": "Webカメラ1台の映像から骨格を推定し、姿勢に合わせて3Dモデルを重ねるARの試作。",
+      "use": "非接触流量観測の現地訓練で、映像に観測範囲の目安を重ねて配置を確認する試作の参考にする。",
+      "caveat": "人物姿勢推定と河川の位置合わせは別の処理。現地では既知点によるカメラ校正と重ね合わせ誤差の確認が必要。",
+      "likes": 2,
+      "stocks": null,
+      "metricsDate": "2026-12-27"
+    },
+    {
       "id": "814e1ee9819790512acd",
       "title": "新卒エンジニアが中途エンジニアのピアメンターをやってみた",
       "url": "https://qiita.com/k5mrt/items/814e1ee9819790512acd",
@@ -2706,6 +2747,26 @@
       "likes": 36,
       "stocks": null,
       "metricsDate": "2026-12-10"
+    },
+    {
+      "id": "97c21c6772846c6021ae",
+      "title": "AIにコードだけ渡してレビューさせたら、仕様どおりの動きまで「直すべき」と言われた",
+      "url": "https://qiita.com/itlicense/items/97c21c6772846c6021ae",
+      "category": "最新記事",
+      "tags": [
+        "テスト・品質保証",
+        "設計・要件定義",
+        "生成AI"
+      ],
+      "collected": "2026-12-27",
+      "published": "2026-12-26",
+      "updated": null,
+      "summary": "Javaの模擬プログラムで仕様書の有無を比較し、仕様書を渡した条件で検出漏れと誤指摘が減った。",
+      "use": "水理解析の前処理の照査で、欠測規則や入力の単位をコードと一緒に渡す。",
+      "caveat": "公開時刻は未確認。人工的な欠陥を用い、採点にもモデルを使った小規模実験。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2026-12-27"
     },
     {
       "id": "992b565294f8646870fa",
