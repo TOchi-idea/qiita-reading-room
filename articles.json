@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-27",
+  "exportedAt": "2026-12-28",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -3779,6 +3779,25 @@
       "metricsDate": null
     },
     {
+      "id": "c92140c6f46119030172",
+      "title": "minecraft_ros2 の紹介",
+      "url": "https://qiita.com/kzs321kzs/items/c92140c6f46119030172",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "点群・3D",
+        "可視化"
+      ],
+      "collected": "2026-12-28",
+      "published": "2025-11-30",
+      "updated": "2025-11-30",
+      "summary": "Minecraft上で仕様値を使った2D・3D LiDARを模擬し、点群、画像、座標変換をROS 2に送る。SLAMとNav2のサンプルも紹介している。",
+      "use": "転用案として、堤防や樋門周辺の単純な地形モデルで障害物や遮蔽を変え、点群の受信や座標変換を実機導入前に試験する。",
+      "caveat": "実証はゲーム内。水面反射や植生による欠測、実機の測距精度は現地データで別途検証する。",
+      "likes": 3,
+      "stocks": null,
+      "metricsDate": "2026-12-28"
+    },
+    {
       "id": "cdf97c48dd34807c5da2",
       "title": "就職した！配属された！さて、技術的な勉強／キャッチアップはどうやってやればいいんだろう？",
       "url": "https://qiita.com/amixedcolor/items/cdf97c48dd34807c5da2",
@@ -4329,6 +4348,26 @@
       "metricsDate": "2026-11-19"
     },
     {
+      "id": "edf1fb6f687d9326f448",
+      "title": "「人が書きました」っていいよね",
+      "url": "https://qiita.com/jnchito/items/edf1fb6f687d9326f448",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "技術文書・知識共有",
+        "学習・キャリア"
+      ],
+      "collected": "2026-12-28",
+      "published": "2026-12-27",
+      "updated": "2026-12-27",
+      "summary": "Rubyの仕様変更について自分で技術記事を書く過程で、想定外の挙動や既存機能に気づいた経験を紹介している。",
+      "use": "解析の引き継ぎ資料を作る際、説明に詰まった条件を一つ選び、最小ケースと確認結果を本文に残す。",
+      "caveat": "筆者の執筆経験に基づくコラム。公開時刻は未確認。",
+      "likes": 11,
+      "stocks": null,
+      "metricsDate": "2026-12-28"
+    },
+    {
       "id": "ef0422b143a1a3f09f92",
       "title": "説明できる古典画像処理を「スキル」として1000個持ち歩く ―― Physical AI のための自作ビジョン工房 Fullseye をつくっている話",
       "url": "https://qiita.com/furuse-kazufumi/items/ef0422b143a1a3f09f92",
@@ -4707,6 +4746,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "fb9756986fc722d87220",
+      "title": "国土地理院の標高データ（DEM）Rustで高速にパースしてGeoTiffに変換するツールを公開しました！（Terrain RGBもあるよ）",
+      "url": "https://qiita.com/nokonoko_1203/items/fb9756986fc722d87220",
+      "category": "人気・注目記事",
+      "tags": [
+        "GIS",
+        "Python",
+        "自動化"
+      ],
+      "collected": "2026-12-28",
+      "published": "2025-06-02",
+      "updated": "2025-06-03",
+      "summary": "地理院DEMのXMLをGeoTIFFなどに変換する既存処理をRustで再実装し、Pythonから呼び出せる形も紹介している。",
+      "use": "複数の流域でDEMを定期更新する際の前処理候補。標準の変換手順と同じ図郭を処理し、出力値と所要時間を比較できる。",
+      "caveat": "実データで座標系、NoData、図郭境界の値を照合する。",
+      "likes": 12,
+      "stocks": null,
+      "metricsDate": "2026-12-28"
     },
     {
       "id": "fc55113ce1d091a2c515",
