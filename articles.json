@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-28",
+  "exportedAt": "2026-12-29",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -62,6 +62,25 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "02a01047e5f2d1bce116",
+      "title": "CodeRabbitの指摘を「テスト」に翻訳する：OSSの家計簿PRで見つかった日付・集計・キャッシュの落とし穴",
+      "url": "https://qiita.com/Guihakka2/items/02a01047e5f2d1bce116",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "テスト・品質保証",
+        "コラム"
+      ],
+      "collected": "2026-12-29",
+      "published": "2026-12-28",
+      "updated": null,
+      "summary": "無効化した口座の過去取引が集計から消える問題について、日付境界、絞り込み、キャッシュをレビューから検証項目に落とし込む事例。",
+      "use": "観測所を廃止しても過年度集計が変わらないことを、廃止日前後のデータでテストする。",
+      "caveat": "公開時刻と更新日は未確認。日付境界は業務で使うタイムゾーンを明示して検証する。",
+      "likes": 2,
+      "stocks": null,
+      "metricsDate": "2026-12-29"
     },
     {
       "id": "03a1a750e48ecd08be29",
@@ -854,6 +873,25 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "27d9b09aa531c8766939",
+      "title": "UnitreeGo2を触る第2弾〖ハード・カスタム編〗",
+      "url": "https://qiita.com/matsutomato/items/27d9b09aa531c8766939",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "点群・3D",
+        "計測・校正"
+      ],
+      "collected": "2026-12-29",
+      "published": "2026-08-13",
+      "updated": "2026-08-13",
+      "summary": "四足歩行ロボットの実機でカメラ、LiDAR、Jetsonの構成やパーツ着脱を確認した。",
+      "use": "樋門管理通路を模した区画を低速で走らせ、撮影死角、搭載位置、通信状態を確認する。",
+      "caveat": "記事は構成確認が中心。濡れた床面の走破性や点検精度は別途検証する。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2026-12-29"
     },
     {
       "id": "28ae7d900463e0f28483",
@@ -1728,6 +1766,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "5e4844e8c62c35b097de",
+      "title": "水文解析 河川次数",
+      "url": "https://qiita.com/mooya/items/5e4844e8c62c35b097de",
+      "category": "人気・注目記事",
+      "tags": [
+        "河川",
+        "GIS",
+        "水文・水理"
+      ],
+      "collected": "2026-12-29",
+      "published": "2025-05-07",
+      "updated": null,
+      "summary": "QGISでDEM由来の流路ラインを整形し、GRASS GISでStrahler次数を付与する手順。",
+      "use": "支川網の概略整理に使い、既存河川網と合流点を照合する。",
+      "caveat": "記事は100mのDEMを使用。小支川の表現は解像度や流路抽出条件に依存する。",
+      "likes": 3,
+      "stocks": null,
+      "metricsDate": "2026-12-29"
     },
     {
       "id": "5ef18060cb45fe6975ec",
