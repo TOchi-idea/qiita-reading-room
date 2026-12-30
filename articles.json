@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-29",
+  "exportedAt": "2026-12-30",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -508,6 +508,26 @@
       "metricsDate": null
     },
     {
+      "id": "193335e7d64794e5cd37",
+      "title": "引き継いだ古いサーバーの現状を読み取り専用で棚卸しするPythonスクリプト",
+      "url": "https://qiita.com/takumi_engineer/items/193335e7d64794e5cd37",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "Python",
+        "保守・運用",
+        "自動化"
+      ],
+      "collected": "2026-12-30",
+      "published": "2026-12-29",
+      "updated": null,
+      "summary": "引き継いだサーバーのOSやソフトの版を読み取り専用で棚卸しし、サポート期限を別ファイルで管理する実装。",
+      "use": "観測データ収集サーバーの引き継ぎで、初日に取得すべきバージョンと期限を定型化する。",
+      "caveat": "対象のアクセス権限と期限情報の出典が必要。公開時刻・更新日は未確認。",
+      "likes": 6,
+      "stocks": null,
+      "metricsDate": "2026-12-30"
+    },
+    {
       "id": "19beadaaea61b0cdca57",
       "title": "ブラウザだけでASTM準拠のレインフロー解析ができるWaveCountを公開しました",
       "url": "https://qiita.com/G3O5/items/19beadaaea61b0cdca57",
@@ -548,6 +568,25 @@
       "likes": 63,
       "stocks": 44,
       "metricsDate": "2026-11-25"
+    },
+    {
+      "id": "1ab451ae8d2eb7e36d1d",
+      "title": "〖初めての衛星データ解析〗QGISでNDVIを用いた耕作地・耕作放棄地分類の実装",
+      "url": "https://qiita.com/SimiChoco_/items/1ab451ae8d2eb7e36d1d",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "GIS",
+        "衛星データ"
+      ],
+      "collected": "2026-12-30",
+      "published": "2025-08-14",
+      "updated": "2025-08-14",
+      "summary": "3時期の光学画像からNDVIを計算し、QGISの式で耕作状況を分類するロジックを紹介。",
+      "use": "河道内の伐採区画と対照区画で同時期のNDVIを比べ、再繁茂の現地確認候補を絞る。",
+      "caveat": "農地向け分類のしきい値は現地で再設定し、雲、水面、季節差を確認する。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2026-12-30"
     },
     {
       "id": "1b5d2874cfb6999e4dc1",
@@ -912,6 +951,25 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "29f690d424cd0a90d131",
+      "title": "QGISを使って北海道で土砂災害が起こりやすそうなエリアを探してみたら、プレートの衝突まで辿り着いた話",
+      "url": "https://qiita.com/TYosh/items/29f690d424cd0a90d131",
+      "category": "人気・注目記事",
+      "tags": [
+        "GIS",
+        "防災"
+      ],
+      "collected": "2026-12-30",
+      "published": "2026-07-18",
+      "updated": "2026-07-18",
+      "summary": "10m DEMから接峰面を作り、実際の標高との差で北海道の起伏を可視化した。",
+      "use": "流域単位で起伏の大きい区間を拾い、既往崩壊箇所や地質図と重ねて調査候補を整理する。",
+      "caveat": "降雨・地質を含まない地形分析。災害発生確率の推定には使えない。",
+      "likes": 4,
+      "stocks": null,
+      "metricsDate": "2026-12-30"
     },
     {
       "id": "2afa94e57cb6d63a69c1",
