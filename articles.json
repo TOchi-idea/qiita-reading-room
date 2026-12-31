@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-30",
+  "exportedAt": "2026-12-31",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -142,6 +142,26 @@
       "metricsDate": null
     },
     {
+      "id": "067abd7b28b0807e8c87",
+      "title": "Architectural Decision Record を一年運用してみた",
+      "url": "https://qiita.com/hanhan1978/items/067abd7b28b0807e8c87",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "設計・要件定義",
+        "技術文書・知識共有"
+      ],
+      "collected": "2026-12-31",
+      "published": "2023-12-01",
+      "updated": "2024-03-05",
+      "summary": "設計判断の背景をADRとして残し、部門を越えて参照できるWikiで一年運用した事例。",
+      "use": "解析条件を変更したとき、比較案、採用理由、再検討の条件を1件ずつ残し、打合せ記録から参照する。",
+      "caveat": "記事は一組織の運用事例。チームで実際に参照する場所に置く。",
+      "likes": 46,
+      "stocks": null,
+      "metricsDate": "2026-12-31"
+    },
+    {
       "id": "06ccfbf7f6a2a24883ff",
       "title": "Claude Codeに同じ調査を繰り返させないためのメモの残し方",
       "url": "https://qiita.com/kentasatomi/items/06ccfbf7f6a2a24883ff",
@@ -180,6 +200,26 @@
       "likes": 35,
       "stocks": 34,
       "metricsDate": "2026-11-12"
+    },
+    {
+      "id": "07af6830d365c68817e0",
+      "title": "水文解析における Landlab の使いどころを整理してみた",
+      "url": "https://qiita.com/rino_yume/items/07af6830d365c68817e0",
+      "category": "人気・注目記事",
+      "tags": [
+        "Python",
+        "水文・水理",
+        "数値解析"
+      ],
+      "collected": "2026-12-31",
+      "published": "2026-05-16",
+      "updated": "2026-05-16",
+      "summary": "DEM上で流向・集水面積・表面流・侵食を部品として組み合わせられるLandlabの用途を整理。",
+      "use": "小流域で流向と集水面積を既存GISの結果と比較し、侵食モデルへ接続する前処理を試す。",
+      "caveat": "研究・試作向けの整理。実務の浸水想定には目的に適合するモデルと検証が必要。",
+      "likes": 0,
+      "stocks": null,
+      "metricsDate": "2026-12-31"
     },
     {
       "id": "091bb9f9f673c33c0247",
@@ -1215,6 +1255,26 @@
       "likes": null,
       "stocks": null,
       "metricsDate": null
+    },
+    {
+      "id": "34ba8dc27a8dc79b8d35",
+      "title": "今度は実在の日本の都市を電車で走れるブラウザゲームをClaude Codeと会話しながら改造した",
+      "url": "https://qiita.com/poruruba/items/34ba8dc27a8dc79b8d35",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "GIS",
+        "点群・3D",
+        "可視化"
+      ],
+      "collected": "2026-12-31",
+      "published": "2026-12-29",
+      "updated": "2026-12-30",
+      "summary": "OSMの線路・駅と地理院タイルの標高・航空写真から走行可能な3D都市を生成。12月30日に新幹線対応を追記。",
+      "use": "河川と鉄道・道路の交差箇所を3Dで俯瞰し、現地調査で確認したい橋梁や盛土の位置を共有する。",
+      "caveat": "線路高と構造物形状は推定。桁下高や浸水判定には測量・台帳を使う。更新時刻は未確認。",
+      "likes": 12,
+      "stocks": null,
+      "metricsDate": "2026-12-31"
     },
     {
       "id": "354c85adb7d46e28e8da",
