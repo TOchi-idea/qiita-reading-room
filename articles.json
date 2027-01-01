@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2026-12-31",
+  "exportedAt": "2027-01-01",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -466,6 +466,25 @@
       "likes": 7,
       "stocks": null,
       "metricsDate": "2026-12-16"
+    },
+    {
+      "id": "1795a86cfbcb157885b0",
+      "title": "検証ログ96本と「0件の朝」が変えた、理由を残す仕組み｜ALPHA FORGE 年末総決算 2026",
+      "url": "https://qiita.com/charge0315/items/1795a86cfbcb157885b0",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "コラム",
+        "テスト・品質保証"
+      ],
+      "collected": "2027-01-01",
+      "published": "2026-12-31",
+      "updated": null,
+      "summary": "個人開発のアルゴリズム検証で、抽出0件の日も判定基準と却下理由を記録した事例。",
+      "use": "点検画像の自動抽出で候補0件の日にも、対象枚数、処理の成否、除外理由を保存する。",
+      "caveat": "公開時刻・更新日は未確認。抽出なしと入力欠測をログ上で区別する。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2027-01-01"
     },
     {
       "id": "17c16bebfd572213e0a7",
@@ -1824,6 +1843,25 @@
       "likes": 4,
       "stocks": null,
       "metricsDate": "2026-12-14"
+    },
+    {
+      "id": "5ab9099193def4451167",
+      "title": "Pythonで医用画像解析1（SimpleITKでMRI画像を読み込む）",
+      "url": "https://qiita.com/PoyaSmith/items/5ab9099193def4451167",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "Python",
+        "画像解析"
+      ],
+      "collected": "2027-01-01",
+      "published": "2020-11-23",
+      "updated": "2020-11-25",
+      "summary": "SimpleITKでMRIのDICOM画像を読み込む手順を紹介。",
+      "use": "土砂・地盤試料のCT画像を断面比較する前に、画素間隔、断面間隔、向きを確認する前処理の参考にする。",
+      "caveat": "記事の実装は医用画像の読み込み。工業CTの出力形式や座標・濃度の校正は別途確認する。",
+      "likes": 14,
+      "stocks": null,
+      "metricsDate": "2027-01-01"
     },
     {
       "id": "5b0ea5059bbcc3fe53a5",
@@ -3831,6 +3869,25 @@
       "likes": 0,
       "stocks": null,
       "metricsDate": "2026-12-10"
+    },
+    {
+      "id": "c01b0a434d340924302b",
+      "title": "QGISで横断線をサクッと作成する",
+      "url": "https://qiita.com/KEI_YAMA/items/c01b0a434d340924302b",
+      "category": "人気・注目記事",
+      "tags": [
+        "GIS",
+        "河川"
+      ],
+      "collected": "2027-01-01",
+      "published": "2023-07-06",
+      "updated": null,
+      "summary": "QGISで河川ラインに沿う等間隔点を作り、横断線を生成する手順。",
+      "use": "河道変化を比較する定点横断の下図を作り、既存の測量断面と重ねて位置と向きを照合する。",
+      "caveat": "蛇行部や合流部では、断面の向きと重複を目視で確認する。",
+      "likes": 24,
+      "stocks": null,
+      "metricsDate": "2027-01-01"
     },
     {
       "id": "c09119c8127949df0bf7",
