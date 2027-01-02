@@ -1,5 +1,5 @@
 {
-  "exportedAt": "2027-01-01",
+  "exportedAt": "2027-01-02",
   "articles": [
     {
       "id": "003be32965af812fb453",
@@ -222,6 +222,25 @@
       "metricsDate": "2026-12-31"
     },
     {
+      "id": "07b7a6752670d672b440",
+      "title": "ATDD × Claude Codeの定期実行で、QiitaとZennの記事をワードクラウドにする「ブログモ」を作ってみた",
+      "url": "https://qiita.com/kishimin/items/07b7a6752670d672b440",
+      "category": "エンジニア向けコラム",
+      "tags": [
+        "テスト・品質保証",
+        "自動化"
+      ],
+      "collected": "2027-01-02",
+      "published": "2027-01-01",
+      "updated": null,
+      "summary": "受け入れテストを先に固定し、画面変更の録画確認を加えた個人開発事例。",
+      "use": "観測データの自動集計でも、欠測・重複・日付境界の期待結果を実装前に固定する。",
+      "caveat": "公開時刻・更新日は未確認。",
+      "likes": 1,
+      "stocks": null,
+      "metricsDate": "2027-01-02"
+    },
+    {
       "id": "091bb9f9f673c33c0247",
       "title": "振動データの周波数解析によるベアリングの状態監視2（原因究明編）",
       "url": "https://qiita.com/ytt/items/091bb9f9f673c33c0247",
@@ -426,6 +445,25 @@
       "likes": 41,
       "stocks": 48,
       "metricsDate": "2026-11-24"
+    },
+    {
+      "id": "165363158273e441e877",
+      "title": "多変量統計的プロセス管理（MSPC）を実装してみた",
+      "url": "https://qiita.com/DS27/items/165363158273e441e877",
+      "category": "異分野からの応用候補",
+      "tags": [
+        "Python",
+        "統計・データ分析"
+      ],
+      "collected": "2027-01-02",
+      "published": "2020-11-14",
+      "updated": "2021-06-22",
+      "summary": "製造設備の正常データから主成分分析を用いて多変量の異常を検知する手法をPythonで実装。",
+      "use": "排水機場の振動・電流・温度の組合せから、点検を要する運転記録を抽出する試行に使う。",
+      "caveat": "起動・定常運転などを分けて基準を作り、既知の点検記録で誤検知を確認する。",
+      "likes": 10,
+      "stocks": null,
+      "metricsDate": "2027-01-02"
     },
     {
       "id": "169f333852eb6efe9f63",
@@ -2387,6 +2425,26 @@
       "likes": 3,
       "stocks": null,
       "metricsDate": "2026-12-22"
+    },
+    {
+      "id": "7458ddffeb0001b1f37c",
+      "title": "GISアプリを起動せずにDEMから河道横断標高を取得するGUIアプリ(CrossSectionDEM_GUI_r008)を作成しました",
+      "url": "https://qiita.com/rino_yume/items/7458ddffeb0001b1f37c",
+      "category": "人気・注目記事",
+      "tags": [
+        "GIS",
+        "河川",
+        "Python"
+      ],
+      "collected": "2027-01-02",
+      "published": "2026-06-27",
+      "updated": null,
+      "summary": "流心線から任意間隔で横断線を生成し、GeoTIFFのDEMから標高を抽出するGUI試作。",
+      "use": "測量断面が少ない区間で横断の概形を確認し、追加調査候補を絞る。",
+      "caveat": "水面下の河床高はDEMの計測方式と欠測を確認し、実測断面と照合する。",
+      "likes": 0,
+      "stocks": null,
+      "metricsDate": "2027-01-02"
     },
     {
       "id": "75ada244f3d93a7156b7",
